@@ -57,6 +57,49 @@ export interface TestimonialSlot {
   hasPhotoSlot: boolean;
 }
 
+export interface CertificateItem {
+  id: string;
+  title: string;
+  issuer: string;
+  number?: string;
+  date: string;
+  location: string;
+  src: string;
+  alt: string;
+}
+
+export const THERAPIST_CERTIFICATES: CertificateItem[] = [
+  {
+    id: 'cert-sport-massage',
+    title: 'Sports Massage & Reposisi Cedera Level 1 Nasional',
+    issuer: 'Perkumpulan Terapis Massage Indonesia (PTMI)',
+    number: '77/STD/PTMI/V/2022',
+    date: '14–15 Mei 2022',
+    location: 'Hotel Atlet, Bengkulu',
+    src: '/assets/aistudio/sertifikat-sport-massage_94b88f0b.webp',
+    alt: 'Sertifikat Pelatihan Sports Massage dan Reposisi Cedera Level 1 Nasional PTMI atas nama Sulaeman, S.Kom. I',
+  },
+  {
+    id: 'cert-keseleo-patah-tulang',
+    title: 'Pelatihan Keseleo & Patah Tulang',
+    issuer: 'PERPATRI (SK Kemenkumham RI No: AHU-0013878. AH.01 07. Tahun 2017)',
+    number: '570/STK.021/PERPATRI/IV/2021',
+    date: '03–04 April 2021',
+    location: 'Tangerang, Banten',
+    src: '/assets/aistudio/sertifikat-keseleo-patah-tulang_b82b21da.webp',
+    alt: 'Sertifikat Pelatihan Keseleo dan Patah Tulang PERPATRI Pusat atas nama Sulaeman',
+  },
+  {
+    id: 'cert-pijat-thailand',
+    title: 'Pijat Thailand, Refleksi Kaki & Guasa Thailand',
+    issuer: 'Persatuan Therapis Sukabumi (Pribumi)',
+    date: '14 Februari 2021',
+    location: 'Rumah Singgah Talesemia, Kota Sukabumi',
+    src: '/assets/aistudio/sertifikat-pijat-thailand_3a04c8f5.webp',
+    alt: 'Piagam Penghargaan Pelatihan Pijat Thailand, Refleksi Kaki Thailand dan Guasa Thailand atas nama Sulaeman',
+  },
+];
+
 export const BUSINESS_INFO = {
   fullName: 'Rumah Terapi Sehat Syariah & Sport Terapi Center Lubuklinggau',
   shortName: 'Sport Terapi Center',
@@ -66,16 +109,17 @@ export const BUSINESS_INFO = {
     'Jl. Amula Rahayu, Lorong PNPM, Kelurahan Marga Rahayu, RT 07 No. 65, Kecamatan Lubuklinggau Selatan II, Kota Lubuklinggau, Sumatera Selatan.',
   shortAddress:
     'Kel. Marga Rahayu, Kec. Lubuklinggau Selatan II, Kota Lubuklinggau',
-  googleMapsSearchUrl:
-    'https://www.google.com/maps/search/?api=1&query=Jl.+Amula+Rahayu+Kelurahan+Marga+Rahayu+Lubuklinggau+Selatan+II+Kota+Lubuklinggau',
+  googleMapsSearchUrl: 'https://maps.app.goo.gl/3XbU8AwvLWN1nDn19',
   logoUrl: '/images/logo-sport-terapi-center-lubuklinggau.webp',
   brochureFrontUrl: '/assets/aistudio/brosur-sport-terapi-center_1dac3576.jpeg',
   brochureServiceUrl: '/assets/aistudio/layanan-sport-terapi-center_f85f8280.jpeg',
   heroImageUrl: '/images/sport-terapi-center-lubuklinggau.webp',
+  therapistPhotoUrl: '/assets/aistudio/profil-sulaeman_6ada57e2.webp',
   social: {
     instagramHandle: '@sportterapycenterlubuklinggau',
     instagramUrl: 'https://www.instagram.com/sportterapycenterlubuklinggau/',
     tiktokName: 'Sport Terapi Center LLG',
+    tiktokUrl: 'https://www.tiktok.com/@sporttherapycenterllg',
     facebookName: 'Sport Terapi Center Lubuklinggau',
   },
   disclaimer:

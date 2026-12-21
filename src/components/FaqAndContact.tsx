@@ -170,12 +170,11 @@ export function FaqAndContact({ onOpenWhatsApp }: FaqAndContactProps) {
                       rel="noopener noreferrer"
                       className="mt-2.5 inline-flex items-center gap-1.5 text-sm font-semibold text-[#087D43] hover:underline"
                     >
-                      <span>Cari Lokasi di Google Maps</span>
+                      <span>Buka Titik Lokasi di Google Maps</span>
                       <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
                     </a>
                     <p className="mt-1 text-xs text-[#26332C]/60">
-                      Tautan menuju pencarian alamat jalan. Peta sematan (embed)
-                      dengan titik koordinat tepat dapat ditambahkan pengelola.
+                      Tautan langsung menuju titik lokasi di Google Maps.
                     </p>
                   </div>
                 </div>
@@ -265,21 +264,15 @@ export function FaqAndContact({ onOpenWhatsApp }: FaqAndContactProps) {
 
                     <div className="flex items-center justify-between gap-2">
                       <span className="text-[#26332C]/75">TikTok:</span>
-                      <button
-                        type="button"
-                        onClick={() =>
-                          handleCopyText('tiktok', BUSINESS_INFO.social.tiktokName)
-                        }
-                        className="inline-flex items-center gap-1.5 font-medium text-[#26332C] hover:text-[#087D43] cursor-pointer"
-                        title="Salin nama akun TikTok"
+                      <a
+                        href={BUSINESS_INFO.social.tiktokUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1.5 font-medium text-[#087D43] hover:underline"
                       >
                         <span>{BUSINESS_INFO.social.tiktokName}</span>
-                        {copiedKey === 'tiktok' ? (
-                          <Check className="w-3.5 h-3.5 text-[#087D43]" aria-hidden="true" />
-                        ) : (
-                          <Copy className="w-3.5 h-3.5 text-[#26332C]/45" aria-hidden="true" />
-                        )}
-                      </button>
+                        <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
+                      </a>
                     </div>
 
                     <div className="flex items-center justify-between gap-2">

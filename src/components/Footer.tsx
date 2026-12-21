@@ -114,7 +114,17 @@ export function Footer() {
                   {BUSINESS_INFO.social.instagramHandle}
                 </a>
               </p>
-              <p>TikTok: {BUSINESS_INFO.social.tiktokName}</p>
+              <p>
+                TikTok:{' '}
+                <a
+                  href={BUSINESS_INFO.social.tiktokUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-white hover:text-[#91C83E] underline"
+                >
+                  {BUSINESS_INFO.social.tiktokName}
+                </a>
+              </p>
               <p>Facebook: {BUSINESS_INFO.social.facebookName}</p>
             </div>
           </div>
