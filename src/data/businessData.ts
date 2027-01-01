@@ -130,16 +130,16 @@ export const WHATSAPP_CONTACTS: WhatsAppContact[] = [
   {
     id: 'wa-1',
     label: 'WhatsApp Utama (Nomor 1)',
-    display: '0898 0612 345',
-    intl: '628980612345',
-    telHref: 'tel:+628980612345',
+    display: '0896 7789 7111',
+    intl: '6289677897111',
+    telHref: 'tel:+6289677897111',
   },
   {
     id: 'wa-2',
     label: 'WhatsApp Alternatif (Nomor 2)',
-    display: '0817 7954 3215',
-    intl: '6281779543215',
-    telHref: 'tel:+6281779543215',
+    display: '0896 7789 7111',
+    intl: '6289677897111',
+    telHref: 'tel:+6289677897111',
   },
 ];
 
